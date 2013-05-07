@@ -9,7 +9,8 @@ You provide DOM instance with UI connectors (IAlert and ILoadProgress) and IJson
 		public DataProvider: FB3DataProvider.IJsonLoaderFactory);
 ```
 After creation and before actual data access you must call Init:
-
+```javascript
 	Init(HyphOn: bool, URL: string, OnDone: { (FB3DOM: IFB3DOM): void; })
+```
 
 OnDone callback will be called when metadata information is ready and the class may start working with the text itself.
