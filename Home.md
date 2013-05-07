@@ -1,3 +1,4 @@
+# FB3Reader documentation
 FB3Reader is a set of classes for browser-based eReaders.
 Some classes are provided as a template and should be rewritten by the consumer (the main example of it are FB3ReaderSite members)
 Some classes are ready-to-use but should be rewritten my consumers in several cases. Say, FB3DataProvider has AJAXDataProvider while implementing the reader on, say, iOs you may want to access your data without browser-powered HttpRequest. This classes could be sometimes rewritten using the native code and just provide the expected interfaces.
