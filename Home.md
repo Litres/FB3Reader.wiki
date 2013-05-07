@@ -1,1 +1,0 @@
-Welcome to the FB3Reader wiki!
