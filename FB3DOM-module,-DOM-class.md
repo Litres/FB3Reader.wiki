@@ -3,14 +3,11 @@ This class is not supposed to be redefined by consumer app, perhaps you will nee
 
 You provide DOM instance with UI connectors (IAlert and ILoadProgress) and IJsonLoaderFactory as a physical data access class:
 
-
+```javascript
 	constructor(public Alert: FB3ReaderSite.IAlert,
 		public Progressor: FB3ReaderSite.ILoadProgress,
-		public DataProvider: FB3DataProvider.IJsonLoaderFactory) {
-		super(null, null, 0);
-		this.ActiveRequests = [];
-	}
-
+		public DataProvider: FB3DataProvider.IJsonLoaderFactory);
+```
 After creation and before actual data access you must call Init:
 
 	Init(HyphOn: bool, URL: string, OnDone: { (FB3DOM: IFB3DOM): void; })
