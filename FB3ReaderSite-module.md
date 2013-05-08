@@ -16,4 +16,7 @@ This is the way for internal reader mechanics to work with "hourglass", "progres
 
 Consumer must implement this interface and provide an instance of it to other classes. You can see ExampleProgressor class (descripted below) to see how it should work.
 
+##### Methods
+* **HourglassOn** - fired when the reader expects (for any reason) the operation to take long. GUI should freese and show some feedback to the user about the fact that current operation will take some time
+* **HourglassOff** - fired when the reader has finished time-consuming operations and (it is believed) it is ready to interact in real-time.
 ### Classes
