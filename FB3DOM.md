@@ -66,5 +66,28 @@ interface IDOMTextReadyCallback { (HTML: InnerHTML): void; }
 ```javascript
 interface InnerHTML extends String {};
 ```
-</td><td valign="top">Just an alias for string, to keep track of where we expect text and where we expect html inside the string.</td></tr>
-</table>
+</td><td valign="top">Just an alias for string, to keep track of where we expect plain text and where we expect html</td></tr>
+<tr><td valign="top">
+<b>ITOC</b>
+</td><td valign="top">
+```javascript
+interface ITOC {				// Compact notation as we plan to transfer this over network, why create overload
+	t?: string;	// title
+	s: number;	// start root node N
+	e: number;	// end root node (including, use [0,-1] Pointer to get last block)
+	c?: ITOC[];	// contents (subitems)
+}
+```
+</td><td valign="top">Definition of the JSON metadata, part Body (see JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>)</td></tr>
+<tr><td valign="top">
+<b>IDataDisposition</b>
+</td><td valign="top">
+```javascript
+interface IDataDisposition {
+	s: number;
+	e: number;
+	url: string;
+	loaded: number; // 0 - not loaded, 1 - requested, 2 - loaded, available
+}
+```
+</td><td valign="top">Definition of the JSON metadata, description of data chunks. See JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>, Parts block. Additional field <code>loaded</code> is used during internal processing.</td></tr></table>
