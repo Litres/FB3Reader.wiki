@@ -1,1 +1,0 @@
-FB3ReaderSite.ILoadProgress interface
