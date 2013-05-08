@@ -11,7 +11,7 @@ FB3ReaderSite contents is more of the example than of the real code. It defines 
 }</code></pre></td><td>Some text</td></tr></table>
 
 #### ILoadProgress
-``` TypeScript
+```typescript
 interface ILoadProgress {
 	HourglassOn(Owner: any, Message?: string): void;
 	Progress(Owner: any, Progress: number): void;
