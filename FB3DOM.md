@@ -71,10 +71,10 @@ interface InnerHTML extends String {};
 <b>ITOC</b>
 </td><td valign="top">
 ```javascript
-interface ITOC {				// Compact notation as we plan to transfer this over network, why create overload
+interface ITOC {
 	t?: string;	// title
 	s: number;	// start root node N
-	e: number;	// end root node (including, use [0,-1] Pointer to get last block)
+	e: number;	// end root node (including)
 	c?: ITOC[];	// contents (subitems)
 }
 ```
@@ -87,7 +87,7 @@ interface IDataDisposition {
 	s: number;
 	e: number;
 	url: string;
-	loaded: number; // 0 - not loaded, 1 - requested, 2 - loaded, available
+	loaded: number; // 0 - not loaded, 1 - requested, 2 - loaded
 }
 ```
 </td><td valign="top">Definition of the JSON metadata, description of data chunks. See JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>, Parts block. Additional field <code>loaded</code> is used during internal processing.</td></tr></table>
