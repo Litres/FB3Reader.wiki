@@ -14,3 +14,4 @@ interface IJsonLoaderFactory {
 
 ```
 </td><td valign="top">Abstract JSON data provider</td></tr>
+</table>
