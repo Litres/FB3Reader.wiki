@@ -29,6 +29,24 @@ interface ILoadProgress {
 }
 ```
 </td><td valign="top">The way for internal reader mechanics to work with "hourglass", "progress" ans other such stuff.</td></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.IAlert">IAlert</a></b>
+</td><td valign="top">
+```javascript
+export interface IAlert {
+	(Message: string): void;
+}
+```
+</td><td valign="top">The way for internal reader mechanics to alert a user in case of some serious error (clone of window.alert())</td></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.INotePopup">INotePopup</a></b>
+</td><td valign="top">
+```javascript
+export interface INotePopup {
+	(NoteBody: FB3DOM.InnerHTML): void;
+}
+```
+</td><td valign="top">When the Reader will want to show the footnote in the poup-up window, it will call this</td></tr>
 </table>
 
 ### Classes
