@@ -1,7 +1,7 @@
 FB3ReaderSite contents is more of the example than of the real code. It defines interfaces consumer application should provide and gives some example classes, implementing this interfaces.
 
 ### Interfaces
-Defined in [Site/FB3ReaderSiteHead.ts](/Litres/FB3Reader/blob/master/Site/FB3ReaderSite.ts) file
+Defined in [Site/FB3ReaderSiteHead.ts](/Litres/FB3Reader/blob/master/Site/FB3ReaderSiteHead.ts) file
 <table>
 <tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
 <tr><td valign="top">
@@ -50,3 +50,13 @@ export interface INotePopup {
 </table>
 
 ### Classes
+Defined in [Site/FB3ReaderSite.ts](/Litres/FB3Reader/blob/master/Site/FB3ReaderSite.ts) file
+<table>
+<tr><th>Class</th><th>Implements</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.ExampleSite">ExampleSite</a></b>
+</td><td valign="top"><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.IFB3ReaderSite">IFB3ReaderSite</a></td><td valign="top">The very basic site for FB3 reader.</td></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.ExampleProgressor">ExampleProgressor</a></b>
+</td><td valign="top"><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.ILoadProgress">ILoadProgress</a></td><td valign="top">"Hourglass coursor on" implementation</td></tr>
+</table>
