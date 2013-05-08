@@ -1,1 +1,23 @@
 Abstraction over tiny DOM-model. Implements top-level logic of data access
+
+### Interfaces
+Defined in [DOM/FB3DOMHead.ts](/Litres/FB3Reader/blob/master/DOM/FB3DOMHead.ts) file
+<table>
+<tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3DOM">IFB3DOM</a></b>
+</td><td valign="top">
+```javascript
+export interface IFB3DOM extends IFB3Block{
+	HyphOn: bool;
+	Progressor: FB3ReaderSite.ILoadProgress;
+	Alert: FB3ReaderSite.IAlert;
+	DataProvider: FB3DataProvider.IJsonLoaderFactory;
+	TOC: ITOC[];
+	DataChunks: IDataDisposition[];
+	Init(HyphOn: bool, URL: string, OnDone: IIFB3DOMReadyFunc);
+	GetHTMLAsync(HyphOn: bool, Range: IRange, Callback: IDOMTextReadyCallback): void;
+}
+```
+</td><td valign="top">Top-level DOM class. Implements asynchronous yet transparent access to chunked book data. Give as output any part of the document as an HTML-fragment.</td></tr>
+</table>
