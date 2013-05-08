@@ -1,5 +1,5 @@
 FB3ReaderSite contents is more of the example than of the real code. It defines interfaces consumer application should provide and gives some example classes, implementing this interfaces.
-[ILoadProgress](FB3ReaderSite.ILoadProgress interface)
+
 ### Interfaces
 <table>
 <tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
