@@ -1,4 +1,16 @@
 The top-level logic of working with data is described in <a href="/Litres/FB3Reader/wiki/FB3DOM">FB3DOM</a> section, `FB3DataProvider` works on "physical" level. It takes URL and returns parsed JSON data. Module includes ready-to-use class <a href="/Litres/FB3Reader/wiki/FB3DataProvider.AJAXDataProvider">AJAXDataProvider</a>, based on for web-browser `XMLHttpRequest` mechanic. Consumer may create it's own implementation, relaying on native IO of the OS, f.e.
 
 ### Interfaces
-sdf
+Defined in [DataProvider/FB3DataProviderHead.ts](/Litres/FB3Reader/blob/master/DataProvider/FB3DataProviderHead.ts) file
+<table>
+<tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJsonLoaderFactory">IJsonLoaderFactory</a></b>
+</td><td valign="top">
+```javascript
+interface IJsonLoaderFactory {
+	Request(URL: string, Callback: IJSonLoadedCallback, Progressor: FB3ReaderSite.ILoadProgress, CustomData?:any);
+}
+
+```
+</td><td valign="top">Abstract JSON data provider</td></tr>
