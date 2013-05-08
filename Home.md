@@ -15,5 +15,5 @@ And there are some classes, like [FB3DOM.DOM](FB3DOM module, DOM class) or FB3Re
 <td valign="top">"Physical-level" data access implementation mechanics. Includes interfaces and AJAX-based implementation for data retrieval.</td></tr>
 <tr><td valign="top"><b><a href="/Litres/FB3Reader/wiki/FB3DOM">FB3DOM</a></b></td>
 <td valign="top">Internal document tree implementation, consistent export of an arbitrary part to HTML. Top-level logic for data retrieval, document representation blocks and retrievable chunks relations.</td></tr>
-<tr><td valign="top"><b><a href="/Litres/FB3Reader/wiki/FB3Reader">FB3Reader</a></b></td>
+<tr><td valign="top"><b>FB3Reader</b></td>
 <td valign="top">The reader engine itself. Renders pages, processes events, relays for anything outside canvas for other modules.</td></tr>
