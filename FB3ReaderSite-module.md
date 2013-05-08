@@ -2,16 +2,22 @@ FB3ReaderSite contents is more of the example than of the real code. It defines 
 
 ### Interfaces
 <table><tr>
-<td>ILoadProgress </td><td><pre><code>interface ILoadProgress {
+<td valign="top">[ILoadProgress](FB3ReaderSite.ILoadProgress interface)</td><td valign="top">
+```javascript
+interface ILoadProgress {
 	HourglassOn(Owner: any, Message?: string): void;
 	Progress(Owner: any, Progress: number): void;
 	HourglassOff(Owner: any): void;
 	Tick(Owner: any): void;
 	Alert: IAlert;
-}</code></pre></td><td>Some text</td></tr></table>
+}
+```
+
+
+</td><td valign="top">Some text</td></tr></table>
 
 #### ILoadProgress
-```typescript
+```javascript
 interface ILoadProgress {
 	HourglassOn(Owner: any, Message?: string): void;
 	Progress(Owner: any, Progress: number): void;
