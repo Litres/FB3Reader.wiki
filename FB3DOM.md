@@ -93,3 +93,16 @@ interface IDataDisposition {
 }
 ```
 </td><td valign="top">Definition of the JSON metadata, description of data chunks. See JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>, Parts block. Additional field <code>loaded</code> is used during internal processing.</td></tr></table>
+
+### Classes
+Defined in [DOM/FB3DOMBlock.ts](/Litres/FB3Reader/blob/master/DOM/FB3DOMBlock.ts) file
+<table>
+<tr><th>Class</th><th>Implements</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b>FB3Tag</b>
+</td><td valign="top"><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3Block">IFB3Block</a>
+</td><td valign="top">Base tree tag. Can map itself (completely and partially) to HTML with <code>GetHTML</code> function</td></tr>
+<tr><td valign="top">
+<b>FB3Text</b>
+</td><td valign="top"><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3Block">IFB3Block</a></td><td valign="top">Text node implementation. Keep in mind: internally every word is a separate object.</td></tr>
+</table>
