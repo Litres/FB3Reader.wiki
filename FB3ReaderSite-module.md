@@ -2,7 +2,9 @@ FB3ReaderSite contents is more of the example than of the real code. It defines 
 
 ### Interfaces
 <table><tr>
-<td valign="top">[ILoadProgress](FB3ReaderSite.ILoadProgress interface)</td><td valign="top">
+<td valign="top">
+[ILoadProgress](FB3ReaderSite.ILoadProgress interface)
+</td><td valign="top">
 ```javascript
 interface ILoadProgress {
 	HourglassOn(Owner: any, Message?: string): void;
