@@ -87,7 +87,7 @@ interface IDataDisposition {
 	s: number;
 	e: number;
 	url: string;
-	loaded: number; // 0 - not loaded, 1 - requested, 2 - loaded
+	loaded: number; // 0 not loaded, 1 requested, 2 loaded
 }
 ```
 </td><td valign="top">Definition of the JSON metadata, description of data chunks. See JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>, Parts block. Additional field <code>loaded</code> is used during internal processing.</td></tr></table>
