@@ -26,3 +26,17 @@ export interface IJSonLoadedCallback {
 ```
 </td><td valign="top">Describes signature for "JSON ready" callback function</td></tr>
 </table>
+
+### Classes
+Defined in [DataProvider/FB3AjaxDataProvider.ts](/Litres/FB3Reader/blob/master/FB3AjaxDataProvider.ts) file
+<table>
+<tr><th>Class</th><th>Implements</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.AJAXDataProvider">AJAXDataProvider</a></b>
+</td><td valign="top"><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJsonLoaderFactory">IJsonLoaderFactory</a></td>
+<td valign="top">Access data with window.XMLHttpRequest</td></tr>
+<tr><td valign="top">
+<b>AjaxLoader</b>
+</td><td valign="top">None
+</td><td valign="top">Internal data access realization</td></tr>
+</table>
