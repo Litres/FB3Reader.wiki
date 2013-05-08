@@ -1,9 +1,10 @@
 FB3ReaderSite contents is more of the example than of the real code. It defines interfaces consumer application should provide and gives some example classes, implementing this interfaces.
-
-### Interfaces
-<table><tr>
-<td valign="top">
 [ILoadProgress](FB3ReaderSite.ILoadProgress interface)
+### Interfaces
+<table>
+<tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.ILoadProgress">ILoadProgress</a></b>
 </td><td valign="top">
 ```javascript
 interface ILoadProgress {
