@@ -1,6 +1,7 @@
 FB3ReaderSite contents is more of the example than of the real code. It defines interfaces consumer application should provide and gives some example classes, implementing this interfaces.
 
 ### Interfaces
+Defined in `Site/FB3ReaderSiteHead.ts` file
 <table>
 <tr><th>Interface</th><th>Definition</th><th>Quick description</th></tr>
 <tr><td valign="top">
