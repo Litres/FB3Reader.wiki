@@ -1,0 +1,1 @@
+Abstraction over tiny DOM-model. Implements top-level logic of data access
