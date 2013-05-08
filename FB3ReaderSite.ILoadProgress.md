@@ -1,7 +1,7 @@
 #### Definition
 ```javascript
 interface ILoadProgress {
-	HourglassOn(Owner: any, Message?: string): void;
+	HourglassOn(Owner: any, LockUI?: boolean, Message?: string): void;
 	Progress(Owner: any, Progress: number): void;
 	HourglassOff(Owner: any): void;
 	Tick(Owner: any): void;
@@ -16,10 +16,12 @@ Consumer must implement this interface and provide an instance of it to other cl
 
 #### Methods
 <dl>
-  <dt>HourglassOn(Owner: any, Message?: string): void;</dt>
+  <dt>HourglassOn(Owner: any, LockUI?: boolean, Message?: string): void;</dt>
   <dd>Fired when the reader's member expects (for any reason) the operation to take long. GUI should freeze and show some feedback to the user about the fact that current operation will take some time and the program is not going to respond.
 <br>
 <b><code>Owner</code></b> - caller instance. As long as internal mechanics of the reader is asynchronous several classes may call <code>HourglassOn</code> and <code>HourglassOff</code> several times. Class should handle that case and remember who have called _on_ and _off_ and really hide hourglass only when ALL caller have ordered to Off (see below).
+<br>
+<b><code>LockUI</code></b> - optional, defines whether or not should interface of the app be locked. For background preloading of data this will be false, while if user action is delayed this will be true. F.E. it's true during initial metadata loading. Defaults to false
 <br>
 <b><code>Message</code></b> - optional plain-text message about the kind of time-consuming activity application is going to perform.
 </dd>
