@@ -24,5 +24,5 @@ export interface IJSonLoadedCallback {
 	(Data: any, CustomData?: any): void;
 }
 ```
-</td><td valign="top">Describes signature for "JSON ready" callback</td></tr>
+</td><td valign="top">Describes signature for "JSON ready" callback function</td></tr>
 </table>
