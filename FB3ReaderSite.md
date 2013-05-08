@@ -21,7 +21,7 @@ interface IFB3ReaderSite {
 </td><td valign="top">
 ```javascript
 interface ILoadProgress {
-	HourglassOn(Owner: any, Message?: string): void;
+	HourglassOn(Owner: any, LockUI?: boolean, Message?: string): void;
 	Progress(Owner: any, Progress: number): void;
 	HourglassOff(Owner: any): void;
 	Tick(Owner: any): void;
