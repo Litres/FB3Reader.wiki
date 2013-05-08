@@ -17,7 +17,7 @@ Consumer must implement this interface and provide it to other classes. You can 
 #### Methods
 <dl>
   <dt>HourglassOn (Owner: any, LockUI?: boolean, Message?: string): void;</dt>
-  <dd>Fired when the reader's member expects (for any reason) the operation to take long. GUI should freeze and show some feedback to the user about the fact that current operation will take some time and the program is not going to respond.
+  <dd>Fired when the reader's member expects (for any reason) the operation to take long. If <code>LockUI</code> is true GUI must freeze and show some feedback to the user about the fact that current operation will take some time and the program is not going to respond. If <code>LockUI</code> is false application should show some "In progress" informer.
 <br>
 <b><code>Owner</code></b> - caller instance. As long as internal mechanics of the reader is asynchronous several classes may call <code>HourglassOn</code> and <code>HourglassOff</code> several times. Class should handle that case and remember who have called _on_ and _off_ and really hide hourglass only when ALL caller have ordered to Off (see below).
 <br>
