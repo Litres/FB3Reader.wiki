@@ -94,7 +94,7 @@ interface IDataDisposition {
 ```
 </td><td valign="top">Definition of the JSON metadata, description of data chunks. See JSON example in <a href="/Litres/FB3Reader/blob/master">120421.toc.js</a>, Parts block. Additional field <code>loaded</code> is used during internal processing.</td></tr></table>
 
-### Classes
+<h3>Classes</h3>
 
 Defined in <a href="/Litres/FB3Reader/blob/master/DOM/FB3DOMBlock.ts">DOM/FB3DOMBlock.ts</a> file
 
