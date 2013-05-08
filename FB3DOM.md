@@ -54,6 +54,13 @@ interface IIFB3DOMReadyFunc{ (FB3DOM: IFB3DOM): void }
 ```
 </td><td valign="top">Calling signature for <code>IFB3DOM.Init</code> callback. See <a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3DOM">IFB3DOM</a> for more details.</td></tr>
 <tr><td valign="top">
+<b>IDOMTextReadyCallback</b>
+</td><td valign="top">
+```javascript
+interface IDOMTextReadyCallback { (HTML: InnerHTML): void; }
+```
+</td><td valign="top">Calling signature for <code>IFB3DOM.GetHTMLAsync</code> callback. See <a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3DOM">IFB3DOM</a> for more details.</td></tr>
+<tr><td valign="top">
 <b>InnerHTML</b>
 </td><td valign="top">
 ```javascript
