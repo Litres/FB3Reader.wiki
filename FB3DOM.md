@@ -37,6 +37,16 @@ interface IFB3Block {
 ```
 </td><td valign="top">Basic DOM block (used for both tags and text fragments). Implements reconstruction of HTML from data tree.</td></tr>
 <tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DOM.IRange">IRange</a></b>
+</td><td valign="top">
+```javascript
+export interface IRange {
+	From: number[];
+	To: number[];
+}
+```
+</td><td valign="top">Range definition for HTML-fragment requests.</td></tr>
+<tr><td valign="top">
 <b>IIFB3DOMReadyFunc</b>
 </td><td valign="top">
 ```javascript
@@ -49,5 +59,5 @@ interface IIFB3DOMReadyFunc{ (FB3DOM: IFB3DOM): void }
 ```javascript
 interface InnerHTML extends String {};
 ```
-</td><td valign="top">Just an alias for string, to keep track of where we expect text and where we expect hsml inside the string.</td></tr>
+</td><td valign="top">Just an alias for string, to keep track of where we expect text and where we expect html inside the string.</td></tr>
 </table>
