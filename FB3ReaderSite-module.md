@@ -17,6 +17,14 @@ This is the way for internal reader mechanics to work with "hourglass", "progres
 Consumer must implement this interface and provide an instance of it to other classes. You can see ExampleProgressor class (descripted below) to see how it should work.
 
 #### Methods
-* **HourglassOn** - fired when the reader expects (for any reason) the operation to take long. GUI should freese and show some feedback to the user about the fact that current operation will take some time
-* **HourglassOff** - fired when the reader has finished time-consuming operations and (it is believed) it is ready to interact in real-time.
+<dl>
+  <dt>HourglassOn(Owner: any, Message: string): void;</dt>
+  <dd>Fired when the reader's member expects (for any reason) the operation to take long. GUI should freeze and show some feedback to the user about the fact that current operation will take some time and the program is not going to respond.
+
+<code>Owner</code> - caller instance. As long as internal mechanics of the reader is asynchronous several classes may call <code>HourglassOn</code> and <code>HourglassOff</code> several times. Class should handle that case and remember who have called _on_ and _off_ and really hide hourglass only when ALL caller have ordered to Off (see below).</dd>
+  <dt>HourglassOff(Owner: any): void;</dt>
+  <dd>Fired when the reader's member has finished time-consuming operations and (it is believed) it is ready to interact in real-time</dd>
+
+</dl>
+
 ### Classes
