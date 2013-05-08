@@ -15,7 +15,9 @@ interface IFB3DOM extends IFB3Block{
 	DataProvider: FB3DataProvider.IJsonLoaderFactory;
 	TOC: ITOC[];
 	DataChunks: IDataDisposition[];
-	Init(HyphOn: bool, URL: string, OnDone: IIFB3DOMReadyFunc);
+	Init(HyphOn: bool,
+		URL: string,
+		OnDone: IIFB3DOMReadyFunc);
 	GetHTMLAsync(HyphOn: bool,
 		Range: IRange,
 		Callback: IDOMTextReadyCallback): void;
