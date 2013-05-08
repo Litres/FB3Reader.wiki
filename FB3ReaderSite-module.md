@@ -1,6 +1,15 @@
 FB3ReaderSite contents is more of the example than of the real code. It defines interfaces consumer application should provide and gives some example classes, implementing this interfaces.
 
 ### Interfaces
+<table><tr>
+<td>ILoadProgress </td><td><pre><code>interface ILoadProgress {
+	HourglassOn(Owner: any, Message?: string): void;
+	Progress(Owner: any, Progress: number): void;
+	HourglassOff(Owner: any): void;
+	Tick(Owner: any): void;
+	Alert: IAlert;
+}</code></pre></td><td>Some text</td></tr></table>
+
 #### ILoadProgress
 ``` TypeScript
 interface ILoadProgress {
