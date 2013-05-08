@@ -22,4 +22,18 @@ interface IFB3DOM extends IFB3Block{
 }
 ```
 </td><td valign="top">Top-level DOM class. Implements asynchronous yet transparent access to chunked book data. Gives any part of the document as an HTML-fragment with <code>GetHTMLAsync</code>.</td></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3Block">IFB3Block</a></b>
+</td><td valign="top">
+```javascript
+export interface IFB3Block {
+	Parent: IFB3Block;
+	Chars: number;
+	ID: number;
+	TagName?: string;
+	GetXPID(): string;
+	GetHTML(HyphOn: bool, Range: IRange): InnerHTML;
+}
+```
+</td><td valign="top">Basic DOM block (used for both tags and text fragments). Implements reconstruction of HTML from data tree.</td></tr>
 </table>
