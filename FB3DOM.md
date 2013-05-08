@@ -26,7 +26,7 @@ interface IFB3DOM extends IFB3Block{
 <b><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3Block">IFB3Block</a></b>
 </td><td valign="top">
 ```javascript
-export interface IFB3Block {
+interface IFB3Block {
 	Parent: IFB3Block;
 	Chars: number;
 	ID: number;
@@ -36,4 +36,11 @@ export interface IFB3Block {
 }
 ```
 </td><td valign="top">Basic DOM block (used for both tags and text fragments). Implements reconstruction of HTML from data tree.</td></tr>
+<tr><td valign="top">
+<b>IIFB3DOMReadyFunc</b>
+</td><td valign="top">
+```javascript
+interface IIFB3DOMReadyFunc{ (FB3DOM: IFB3DOM): void }
+```
+</td><td valign="top">Calling signature for <code>IFB3DOM.Init</code> callback. See <a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3DOM">IFB3DOM</a> for more details.</td></tr>
 </table>
