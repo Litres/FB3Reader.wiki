@@ -8,10 +8,21 @@ Defined in [DataProvider/FB3DataProviderHead.ts](/Litres/FB3Reader/blob/master/D
 <b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJsonLoaderFactory">IJsonLoaderFactory</a></b>
 </td><td valign="top">
 ```javascript
-interface IJsonLoaderFactory {
-	Request(URL: string, Callback: IJSonLoadedCallback, Progressor: FB3ReaderSite.ILoadProgress, CustomData?:any);
+export interface IJsonLoaderFactory {
+	Request(URL: string,
+		Callback: IJSonLoadedCallback,
+		Progressor: FB3ReaderSite.ILoadProgress,
+		CustomData?: any);
 }
-
 ```
 </td><td valign="top">Abstract JSON data provider</td></tr>
+<tr><td valign="top">
+<b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJSonLoadedCallback">IJSonLoadedCallback</a></b>
+</td><td valign="top">
+```javascript
+export interface IJSonLoadedCallback {
+	(Data: any, CustomData?: any): void;
+}
+```
+</td><td valign="top">Describes signature for "JSON ready" callback</td></tr>
 </table>
