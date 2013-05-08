@@ -21,5 +21,5 @@ interface IFB3DOM extends IFB3Block{
 		Callback: IDOMTextReadyCallback): void;
 }
 ```
-</td><td valign="top">Top-level DOM class. Implements asynchronous yet transparent access to chunked book data. Give as output any part of the document as an HTML-fragment.</td></tr>
+</td><td valign="top">Top-level DOM class. Implements asynchronous yet transparent access to chunked book data. Gives any part of the document as an HTML-fragment with <code>GetHTMLAsync</code>.</td></tr>
 </table>
