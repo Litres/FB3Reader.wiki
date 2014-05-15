@@ -21,7 +21,7 @@ Consumer must implement this interface and provide it to other classes. You can 
 <br>
 <b><code>Owner</code></b> - caller instance. As long as internal mechanics of the reader is asynchronous several classes may call <code>HourglassOn</code> and <code>HourglassOff</code> several times. Class should handle that case and remember who have called on and off and really hide hourglass only when ALL callers have ordered to Off (see <code>HourglassOff</code> below).
 <br>
-<b><code>LockUI</code></b> - optional, defines whether or not should interface of the app be locked. For background preloading of data this will be false, while if user action is delayed this will be true. F.E. it's true during initial metadata loading. Defaults to false
+<b><code>LockUI</code></b> - optional, defines whether or not should interface of the app be locked. For background preloading of data this will be false, while if user action is delayed this will be true. For example, it's true during initial metadata loading. Defaults to false
 <br>
 <b><code>Message</code></b> - optional plain-text message about the kind of time-consuming activity application is going to perform.
 </dd>
