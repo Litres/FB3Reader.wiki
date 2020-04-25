@@ -7,6 +7,7 @@ Defined in [DOM/FB3DOMHead.ts](/Litres/FB3Reader/blob/master/DOM/FB3DOMHead.ts) 
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3DOM">IFB3DOM</a></b>
 </td><td valign="top">
+
 ```javascript
 interface IFB3DOM extends IFB3Block{
 	HyphOn: bool;
@@ -27,6 +28,7 @@ interface IFB3DOM extends IFB3Block{
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3DOM.IFB3Block">IFB3Block</a></b>
 </td><td valign="top">
+
 ```javascript
 interface IFB3Block {
 	Parent: IFB3Block;
@@ -41,6 +43,7 @@ interface IFB3Block {
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3DOM.IRange">IRange</a></b>
 </td><td valign="top">
+
 ```javascript
 export interface IRange {
 	From: number[];
@@ -51,6 +54,7 @@ export interface IRange {
 <tr><td valign="top">
 <b>IIFB3DOMReadyFunc</b>
 </td><td valign="top">
+
 ```javascript
 interface IIFB3DOMReadyFunc{ (FB3DOM: IFB3DOM): void }
 ```
@@ -58,6 +62,7 @@ interface IIFB3DOMReadyFunc{ (FB3DOM: IFB3DOM): void }
 <tr><td valign="top">
 <b>IDOMTextReadyCallback</b>
 </td><td valign="top">
+
 ```javascript
 interface IDOMTextReadyCallback { (HTML: InnerHTML): void; }
 ```
@@ -65,6 +70,7 @@ interface IDOMTextReadyCallback { (HTML: InnerHTML): void; }
 <tr><td valign="top">
 <b>InnerHTML</b>
 </td><td valign="top">
+
 ```javascript
 interface InnerHTML extends String {};
 ```
@@ -72,6 +78,7 @@ interface InnerHTML extends String {};
 <tr><td valign="top">
 <b>ITOC</b>
 </td><td valign="top">
+
 ```javascript
 interface ITOC {
 	t?: string;	// title
@@ -84,6 +91,7 @@ interface ITOC {
 <tr><td valign="top">
 <b>IDataDisposition</b>
 </td><td valign="top">
+
 ```javascript
 interface IDataDisposition {
 	s: number;
