@@ -7,6 +7,7 @@ Defined in [DataProvider/FB3DataProviderHead.ts](/Litres/FB3Reader/blob/master/D
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJsonLoaderFactory">IJsonLoaderFactory</a></b>
 </td><td valign="top">
+
 ```javascript
 export interface IJsonLoaderFactory {
 	Request(URL: string,
@@ -19,6 +20,7 @@ export interface IJsonLoaderFactory {
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3DataProvider.IJSonLoadedCallback">IJSonLoadedCallback</a></b>
 </td><td valign="top">
+
 ```javascript
 export interface IJSonLoadedCallback {
 	(Data: any, CustomData?: any): void;
