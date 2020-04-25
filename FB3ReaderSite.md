@@ -7,6 +7,7 @@ Defined in [Site/FB3ReaderSiteHead.ts](/Litres/FB3Reader/blob/master/Site/FB3Rea
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.IFB3ReaderSite">IFB3ReaderSite</a></b>
 </td><td valign="top">
+
 ```javascript
 interface IFB3ReaderSite {
 	Progressor: ILoadProgress;
@@ -19,6 +20,7 @@ interface IFB3ReaderSite {
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.ILoadProgress">ILoadProgress</a></b>
 </td><td valign="top">
+
 ```javascript
 interface ILoadProgress {
 	HourglassOn(Owner: any, LockUI?: boolean, Message?: string): void;
@@ -32,6 +34,7 @@ interface ILoadProgress {
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.IAlert">IAlert</a></b>
 </td><td valign="top">
+
 ```javascript
 export interface IAlert {
 	(Message: string): void;
@@ -41,6 +44,7 @@ export interface IAlert {
 <tr><td valign="top">
 <b><a href="/Litres/FB3Reader/wiki/FB3ReaderSite.INotePopup">INotePopup</a></b>
 </td><td valign="top">
+
 ```javascript
 export interface INotePopup {
 	(NoteBody: FB3DOM.InnerHTML): void;
